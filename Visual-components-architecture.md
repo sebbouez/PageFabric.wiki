@@ -66,4 +66,4 @@ For example, when you select the **Primary Color Foreground** style, the tag wil
 
 **User features**
 
-The typing experience in a **Text container** is similar to text editing in Word. When text selection changes, a mini toolbar appears, the text format options are enabled (bold, italic, alignment...). It is possible to change heading level, and apply WordArt style (H1 with CSS3 
+The typing experience in a **Text container** is similar to text editing in Word. When text selection changes, a mini toolbar appears, the text format options are enabled (bold, italic, alignment...). It is possible to change heading level, and apply WordArt style (H1 with CSS3).
