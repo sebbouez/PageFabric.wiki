@@ -1,7 +1,8 @@
 Welcome to the PageFabric technical wiki!
 
-## Web site folder organization
-
+## File format and folders
+**[Tipical web site folder organization](../Website-folder-organization)**  
+This article explains how are stored the files of your web site
 
 ## Extend PageFabric
 
