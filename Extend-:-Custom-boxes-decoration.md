@@ -52,3 +52,18 @@ When the user selects this Box Decoration, the CSS class `pfSamplesBoxDecoration
         </pf:CssContent>
   
       </pf:BoxDecoration>
+
+## Warning
+
+Note that Box Decoration can apply to **Boxes** and **Cards**.  
+It means that you must be careful when you create your CSS rules.  
+Let's say you create this rule
+
+    .myRule { background:red; }
+
+It will apply to the whole component. In the case of **Card** the result won't be as good as expected because the **Card** as a security inner Padding (due to Flex floating). So you should better write this:
+
+    .pfBox.myRule { background:red; }
+    .pfCard.myRule .cardFill { background:red; }
+
+This way, your Red background will apply properly in **Boxes** AND **Cards**. (See [Visual Components Architecture](../Visual-components-architecture/))
