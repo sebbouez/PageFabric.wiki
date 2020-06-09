@@ -20,7 +20,7 @@ The root node must contain these nodes:
 This example will create a new Box Decoration.  
 It's name is variable depending on the user's system language.  
 If the user if French, he will see "Décoration de boite 1" in his combobox. If he is English, he will see "Box decoration sample 1".  
-When the user selects this Box Decoration, the CSS class `pfSamplesBoxDecoration1` will be added to the selected `section.pfBox`.
+When the user selects this Box Decoration, the CSS class `pfSamplesBoxDecoration1` will be added to the selected `section.pfBox`. (See [Visual Components Architecture](../Visual-components-architecture/))
 
       <?xml version="1.0" encoding="utf-8" ?>
 
