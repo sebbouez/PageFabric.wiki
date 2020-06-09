@@ -10,4 +10,7 @@ This article explains how are stored the files of your web site
 This article explains how the common visual components are built.
  
 **[Create custom Box Decoration](./Extend-:-Custom-boxes-decoration)**  
-This article explains how to add a custom Box Decoration Style in the **Style and layout** panel when you select a **Box** or a **Card**
+This article explains how to add a custom Box Decoration Style in the **Style and layout** panel when you select a **Box** or a **Card**.
+
+**[Plugins](./Plugins)**  
+This article explains how to create and deploy Plugins.
