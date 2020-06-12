@@ -1,4 +1,9 @@
-This article describes the XML file that must be created to add custom **Box decoration** in the **Styles and layout** panel.
+This article describes the XML file that must be created to add custom **Box decoration** in the **Styles and layout** panel.  
+Files are named `*.pfdecoration`
+
+The files are stored in this folder:
+`C:\Users\_user_\AppData\Local\PageFabric\CustomItems`
+
 
 **Root Node**
 
