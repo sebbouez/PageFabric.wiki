@@ -46,11 +46,34 @@ PageFabric.Client.Activated(function() {
 Occurs when the user opens or switches to another document. Use it if you must refresh your extension when active document has changed. The event will fire even if your extension is not currently active (the tab may not be active in the UI).
 
 **Arguments** 
-* (page): The new context
+* `page` The new context
 
 **Example**
 ``` js
 PageFabric.Client.ContextChanged(function(data) {
     // what to do when the user has loaded another page in its workspace
 });
+```
+
+
+## Methods
+
+Name | Description
+------------ | -------------
+[GetApplicationVersionAsync](#getapplicationversionasync-method) | Returns the application version number
+
+### GetApplicationVersionAsync() Method
+Returns the application version number.
+
+**Arguments**
+* None
+
+**Returns**
+* `string` The application version number. It looks like: 2020.11.01.0
+
+**Example**
+``` js
+// as the method is Async, you have to wait for the result using "await"
+let appVersion = await PageFabric.Client.GetApplicationVersionAsync();
+document.getElementById("myDiv").innerText = "You are using PageFabric V." + appVersion;
 ```
