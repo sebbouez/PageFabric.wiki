@@ -5,9 +5,6 @@ PageFabric tasks pane extensions are new ways to extend the application by addin
 ## Architecture
 ![](https://github.com/sebbouez/PageFabric/blob/master/WikiAssets/pf_api1.png)
 
-## Security
-Some features are disabled in task pane extensions, such as: Javascript "alert", "prompt", "confirm", "window.open". Also, you cannot open a new browser window using "target='_blank'". Consider making your extension a good UI using layers or custom alerts and input dialogs.
-
 ## What's next?
+* [Read the Javascript API Overview](Javascript-API-Reference-Overview)
 * [Create a task pane extension using the Javascript API](Creating-a-task-pane-extension-using-Javascript-API)
-* [Read the Javascript API Reference](Javascript-API-Reference-Overview)
