@@ -1,6 +1,5 @@
-**Extensions in PageFabric**  
-* Extensions Concept
-* Create an extension
+**Extending PageFabric**  
+* [Task pane extensions](PageFabric-Task-pane-extensions)
 
 **Extensions Javascript API Reference**  
 * [Client Class](Client-class)
