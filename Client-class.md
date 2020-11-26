@@ -28,7 +28,7 @@ Name | Description
 
 ## Activated Event
 Will occur when the user activates your extension in the UI (your extension becomes active/visible).  
-The event won't fire when the extension is launched for the first time. It will only happen when the extension was launched and not currently active.
+The event won't fire when the extension is launched for the first time. It will only happen when the extension was already launched but not currently active.
 
 **Arguments**  
 * None
@@ -46,7 +46,7 @@ PageFabric.Client.Activated(function() {
 Occurs when the user opens or switches to another document. Use it if you must refresh your extension when active document has changed. The event will fire even if your extension is not currently active (the tab may not be active in the UI).
 
 **Arguments** 
-* `page` The new context
+* `[Page](page-class)` The new context
 
 **Example**
 ``` js
