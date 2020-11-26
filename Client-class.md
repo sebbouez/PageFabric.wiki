@@ -10,6 +10,7 @@ Name | Type | Description
 ------------ | ------------- | -------------
 [SiteSettings](#sitesettings-property) | SiteSettings class | Provides methods to store information in the website settings
 [UserSettings](#usersettings-property) | UserSettings class | Provides methods to store information in the user profile
+Workspace | Workspace class | Provides methods to work with the UI workspace
 
 ## SiteSettings Property
 Provides methods to store information in the website settings  
