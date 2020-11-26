@@ -10,4 +10,4 @@ Some features are disabled in task pane extensions, such as: Javascript "alert",
 
 ## What's next?
 * [Create a task pane extension using the Javascript API](Creating-a-task-pane-extension-using-Javascript-API)
-* [Read the API documentation](PageFabric-Class)
+* [Read the Javascript API Reference](Javascript-API-Reference-Overview)
