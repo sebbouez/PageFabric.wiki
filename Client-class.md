@@ -60,7 +60,7 @@ PageFabric.Client.ContextChanged(function(data) {
 
 Name | Description
 ------------ | -------------
-[GetApplicationVersionAsync](#getapplicationversionasync-method) | Returns the application version number
+[GetApplicationVersionAsync()](#getapplicationversionasync-method) | Returns the application version number
 
 ### GetApplicationVersionAsync() Method
 Returns the application version number.
