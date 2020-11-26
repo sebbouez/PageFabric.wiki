@@ -1,3 +1,5 @@
+[PageFabric docs for developers](../)
+
 **Extending PageFabric**  
 * [Task pane extensions](PageFabric-Task-pane-extensions)
 
