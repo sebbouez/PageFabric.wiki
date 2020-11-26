@@ -7,13 +7,13 @@ This class provides methods to read/edit the current document.
 
 
 
-## Events
+# Events
 
 Name | Description
 ------------ | -------------
 [SelectionChanged](#selectionchanged-event) | Will occur when the user selects or deselects a Part on the current active document
 
-### SelectionChanged Event
+## SelectionChanged Event
 Will occur when the user selects or deselects an element on the current document.
 
 **Arguments**  
@@ -32,7 +32,7 @@ PageFabric.Document.SelectionChanged(function(data) {
 });
 ```
 
-## Methods
+# Methods
 
 Name | Description
 ------------ | -------------
@@ -41,7 +41,7 @@ Name | Description
 [GetSelectionAsync()](#getselectionasync-method) | Returns the selected Part from the current page
 [ReplaceSelectedTextAsync(string)](#replaceselectedtextasyncstring-method) | Replaces the current selected text on the page
 
-### AppendPartAsync(string) Method
+## AppendPartAsync(string) Method
 Appends an element on the page, just under the current selected element. If no element is selected, it will be added at the bottom of the page content area.
 
 **Arguments**
@@ -64,7 +64,7 @@ PageFabric.Document.AppendPartAsync("<h1>Lorem ipsum</h1>").then(function (r) {
 
 
 
-### GetSelectedTextAsync() Method
+## GetSelectedTextAsync() Method
 Returns the selected text from the current page.
 
 **Arguments**
@@ -81,7 +81,7 @@ document.getElementById("myDiv").innerText = "You selected " + selectedText;
 
 
 
-### GetSelectionAsync() Method
+## GetSelectionAsync() Method
 Returns the selected HTML Part from the current page.
 
 **Arguments**
@@ -104,7 +104,7 @@ else {
 
 
 
-### ReplaceSelectedTextAsync(string) Method
+## ReplaceSelectedTextAsync(string) Method
 Replaces the selected text on the current page with the specified value. The value must be pure text. No HTML will be interpreted.  
 If there is no selection at that time, nothing will happen. .
 
