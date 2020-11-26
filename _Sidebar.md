@@ -5,7 +5,8 @@
 * [Create your first task pane extension](Creating-a-task-pane-extension-using-Javascript-API)
 * Debug your task pane extension
 
-**Javascript API Reference**  
+**Javascript API Reference** 
+* [Overview](Javascript-API-Reference-Overview) 
 * [Client Class](Client-class)
 * [Document Class](Document-class)
 * [PageFabric Class](PageFabric-Class)
