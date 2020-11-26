@@ -1,4 +1,4 @@
-[PageFabric docs for developers](../)
+[PageFabric docs for developers](https://github.com/sebbouez/PageFabric/wiki)
 
 **Extending PageFabric**  
 * [Task pane extensions](PageFabric-Task-pane-extensions)
