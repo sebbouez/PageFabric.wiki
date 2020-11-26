@@ -1,5 +1,3 @@
-# PageFabric Class
-
 **Usage**: PageFabric  
 The base class for all operations in a task pane extension for PageFabric.
 
