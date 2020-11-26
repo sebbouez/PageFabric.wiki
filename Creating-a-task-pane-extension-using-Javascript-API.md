@@ -23,7 +23,7 @@ Your file should look like that at this point:
     <script src="local://pfapi.js"></script>
 </head>
 <body>
-    <h1>My first task pane extension</h1>
+
 </body>
 </html>
 ```
@@ -40,6 +40,30 @@ In the `body` section, add a `script` tag to add some Javascript code.
 </script>
 ```
 > **Please note**: The Javascript API works asynchronously. If you need to learn about sync/async programming in Javascript, have a look at [https://javascript.info/async-await](https://javascript.info/async-await)
+
+Save your file.  
+Now it should look like this:
+
+```html
+<!DOCTYPE html>
+<html lang="en-US">
+<meta charset="utf-8">
+<head>
+    <script src="local://pfapi.js"></script>
+</head>
+<body>
+
+<script>
+(async () => {
+    let appVersion = await PageFabric.Client.GetApplicationVersionAsync();
+    document.write("Hello from PageFabric V" + appVersion);
+})();
+</script>
+
+</body>
+</html>
+```
+You can download the sample file here: [https://github.com/sebbouez/PageFabric/blob/master/Examples/Extensions/taskpane_1.html](https://github.com/sebbouez/PageFabric/blob/master/Examples/Extensions/taskpane_1.html)
 
 ## What's next?
 * Debug your extension in PageFabric
