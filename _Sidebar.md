@@ -12,3 +12,5 @@
 * [Client Class](Client-class)
 * [Document Class](Document-class)
 * [PageFabric Class](PageFabric-Class)
+* [WebPage Class](WebPage-Class)
+* [WebSite Class](WebSite-Class)
