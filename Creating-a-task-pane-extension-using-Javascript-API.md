@@ -1,6 +1,6 @@
-First, start by reading the PageFabric Task pane extensions concept.  
+First, make sure you have read the [Task pane extensions concept](PageFabric-Task-pane-extensions). 
 
-Before you start, make sure you fill those requirements:
+Here are the prerequisites to start in good conditions:
 * You know Javascript and how the Web works
 * You are used to create and debug Web applications using Chromium dev tools
 * You own a dedicated space on the Web to host your creations
@@ -39,7 +39,7 @@ In the `body` section, add a `script` tag to add some Javascript code.
 })();
 </script>
 ```
-> Please note: The Javascript API works asynchronously. If you need to learn about sync/async programming in Javascript, have a look at [https://javascript.info/async-await](https://javascript.info/async-await)
+> **Please note**: The Javascript API works asynchronously. If you need to learn about sync/async programming in Javascript, have a look at [https://javascript.info/async-await](https://javascript.info/async-await)
 
 ## What's next?
 * Debug your extension in PageFabric
