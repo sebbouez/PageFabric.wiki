@@ -1,0 +1,130 @@
+**Usage**: PageFabric.Document  
+This class provides methods to read/edit the current document.
+
+* [Properties](#properties)
+* [Events](#events)
+* [Methods](#methods)
+
+
+
+## Events
+
+Name | Description
+------------ | -------------
+[SelectionChanged](#selectionchanged-event) | Will occur when the user selects or deselects a Part on the current active document
+
+### SelectionChanged Event
+Will occur when the user selects or deselects an element on the current document.
+
+**Arguments**  
+* `PartElement` The selected element on the document. If the user deselects all elements, the data is null.
+
+**Example**  
+
+``` js
+PageFabric.Document.SelectionChanged(function(data) {
+    if (data == null) { 
+        // nothing is selected on the document
+    }
+    else {
+        // check details from the "data" object
+    }
+});
+```
+
+## Methods
+
+Name | Description
+------------ | -------------
+[AppendPartAsync(string)](#appendpartasyncstring-method) | Adds an element to the current page
+[GetSelectedTextAsync()](#getselectedtextasync-method) | Returns the selected text from the current page
+[GetSelectionAsync()](#getselectionasync-method) | Returns the selected Part from the current page
+[ReplaceSelectedTextAsync(string)](#replaceselectedtextasyncstring-method) | Replaces the current selected text on the page
+
+### AppendPartAsync(string) Method
+Appends an element on the page, just under the current selected element. If no element is selected, it will be added at the bottom of the page content area.
+
+**Arguments**
+* `string` The piece of HTML code to append on the page.
+
+**Returns**
+* `string` The internal Id of the created Part on the page.
+
+**Exceptions**  
+An error will be thrown if the provided html contains unsupported element, such as: `iframe`, `script`, `link`, `style`, `object`.
+
+**Example** 
+``` js
+PageFabric.Document.AppendPartAsync("<h1>Lorem ipsum</h1>").then(function (r) {
+    // everything is OK
+}, function(er) {
+    // display a message
+});
+```
+
+
+
+### GetSelectedTextAsync() Method
+Returns the selected text from the current page.
+
+**Arguments**
+* None
+
+**Returns**
+* `string` The selected text from the current page. If the user did not select text, the result is empty.
+
+**Example** 
+``` js
+let selectedText = await PageFabric.Document.GetSelectedTextAsync();
+document.getElementById("myDiv").innerText = "You selected " + selectedText;
+```
+
+
+
+### GetSelectionAsync() Method
+Returns the selected HTML Part from the current page.
+
+**Arguments**
+* None
+
+**Returns**
+* `PartElement` The selected Part from the current page. If the user did not select anything, the result is null.
+
+**Example** 
+``` js
+let selectedObject = await PageFabric.Document.GetSelectionAsync();
+if (selectedObject != null) {
+    // do something with the selected Part
+}
+else {
+    // do something when there is no selection
+}
+```
+
+
+
+
+### ReplaceSelectedTextAsync(string) Method
+Replaces the selected text on the current page with the specified value. The value must be pure text. No HTML will be interpreted.  
+If there is no selection at that time, nothing will happen. .
+
+**Arguments**
+* `string` The text to set in place of the current selection.
+
+**Returns**
+* None
+
+**Exceptions**
+* `NoPageOpenedError` Will occur when no page is currently opened.
+
+**Example** 
+``` js
+PageFabric.Document.ReplaceSelectedTextAsync("hello world").then(function (r) {
+    // success
+}, function(er) {
+    if (er == "NoPageOpenedError")
+    {
+        // no page is opened
+    }
+});
+```
