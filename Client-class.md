@@ -4,29 +4,29 @@
 * [Events](#events)
 * [Methods](#methods)
 
-## Properties
+# Properties
 
 Name | Type | Description
 ------------ | ------------- | -------------
 [SiteSettings](#sitesettings-property) | SiteSettings class | Provides methods to store information in the website settings
 [UserSettings](#usersettings-property) | UserSettings class | Provides methods to store information in the user profile
 
-### SiteSettings Property
+## SiteSettings Property
 Provides methods to store information in the website settings  
 **Type**: SiteSettings class
 
-### UserSettings Property
+## UserSettings Property
 Provides methods to store information in the user profile  
 **Type**: UserSettings class
 
-## Events
+# Events
 
 Name | Description
 ------------ | -------------
 [Activated](#activated-event) | Will occur when the user activates your extension in the UI (your extension becomes active/visible)
 [ContextChanged](#contextchanged-event) | Will occur when the user opens or switches to another document
 
-### Activated Event
+## Activated Event
 Will occur when the user activates your extension in the UI (your extension becomes active/visible).  
 The event won't fire when the extension is launched for the first time. It will only happen when the extension was launched and not currently active.
 
@@ -42,7 +42,7 @@ PageFabric.Client.Activated(function() {
 ```
 
 
-### ContextChanged Event
+## ContextChanged Event
 Occurs when the user opens or switches to another document. Use it if you must refresh your extension when active document has changed. The event will fire even if your extension is not currently active (the tab may not be active in the UI).
 
 **Arguments** 
@@ -56,13 +56,13 @@ PageFabric.Client.ContextChanged(function(data) {
 ```
 
 
-## Methods
+# Methods
 
 Name | Description
 ------------ | -------------
 [GetApplicationVersionAsync()](#getapplicationversionasync-method) | Returns the application version number
 
-### GetApplicationVersionAsync() Method
+## GetApplicationVersionAsync() Method
 Returns the application version number.
 
 **Arguments**
