@@ -37,6 +37,7 @@ PageFabric.Document.SelectionChanged(function(data) {
 Name | Description
 ------------ | -------------
 [AppendPartAsync(string)](#appendpartasyncstring-method) | Adds an element to the current page
+[GetPropertiesAsync()](#getpropertiesasync-method) | Returns the current page Properties
 [GetSelectedTextAsync()](#getselectedtextasync-method) | Returns the selected text from the current page
 [GetSelectionAsync()](#getselectionasync-method) | Returns the selected Part from the current page
 [ReplaceSelectedTextAsync(string)](#replaceselectedtextasyncstring-method) | Replaces the current selected text on the page
@@ -61,6 +62,27 @@ PageFabric.Document.AppendPartAsync("<h1>Lorem ipsum</h1>").then(function (r) {
     // display a message
 });
 ```
+
+
+
+## GetPropertiesAsync() Method
+Returns the selected text from the current page.
+
+**Arguments**
+* None
+
+**Returns**
+* [`DocumentProperties`](DocumentProperties-Struct) The current page properties. If there is no page opened, the result is null.
+
+**Example** 
+``` js
+let docProperties = await PageFabric.Document.GetPropertiesAsync();
+if (docProperties != null)
+{
+    let pageDescription = docProperties.Description;
+}
+```
+
 
 
 
