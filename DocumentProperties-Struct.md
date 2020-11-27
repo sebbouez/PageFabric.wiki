@@ -44,6 +44,8 @@ let docProperties = await PageFabric.Document.GetPropertiesAsync();
 if (docProperties != null)
 {
     let pageLanguage = docProperties.Language;
+    // value looks like "en" or "en-us"
+    // it depends on what the user selected when he created his Website in PageFabric
 }
 ```
 
