@@ -47,7 +47,7 @@ PageFabric.Client.Activated(function() {
 Occurs when the user opens or switches to another document. Use it if you must refresh your extension when active document has changed. The event will fire even if your extension is not currently active (the tab may not be active in the UI).
 
 **Arguments** 
-* [`WebPage`](webpage-class) The new context
+* [`DocumentProperties`](DocumentProperties-Struct) The new context. Is there is no page opened or if the current tab in the workspace is a tool window (Website publication, Help...) the result is null.
 
 **Example**
 ``` js
