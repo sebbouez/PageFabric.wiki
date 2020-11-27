@@ -66,6 +66,6 @@ Now it should look like this:
 You can download the sample file here: [https://github.com/sebbouez/PageFabric/blob/master/Examples/Extensions/taskpane_1.html](https://github.com/sebbouez/PageFabric/blob/master/Examples/Extensions/taskpane_1.html)
 
 ## What's next?
-* Debug your extension in PageFabric
-* Deploy your extension on your Web Host
-* Register your extension in PageFabric Marketplace
+* [Debug your task pane extension](Use-Dev-Mode-to-debug-your-extensions)
+* Deploy your extension on your Web Host (soon!)
+* Register your extension in PageFabric Marketplace (soon!)
