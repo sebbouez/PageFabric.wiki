@@ -5,7 +5,7 @@
 
 **Getting started**  
 * [Create your first task pane extension](Creating-a-task-pane-extension-using-Javascript-API)
-* Debug your task pane extension
+* [Debug your task pane extension](Use-Dev-Mode-to-debug-your-extensions)
 
 **Javascript API Reference** 
 * [Overview](Javascript-API-Reference-Overview) 
