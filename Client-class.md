@@ -8,13 +8,47 @@
 
 Name | Type | Description
 ------------ | ------------- | -------------
+[AppVersion](#appversion-property) | string | The PageFabric application version number
 [SiteSettings](#sitesettings-property) | SiteSettings class | Provides methods to store information in the website settings
+[UILanguage](#uilanguage-property) | string | The PageFabric application UI language code
 [UserSettings](#usersettings-property) | UserSettings class | Provides methods to store information in the user profile
 Workspace | Workspace class | Provides methods to work with the UI workspace
+
+
+## AppVersion Property
+The PageFabric application version number. This property is read only.    
+**Type**: string  
+**Example**
+```js
+let appVersion = PageFabric.Client.AppVersion;
+document.write("Hello from PageFabric V" + appVersion);
+```
+
 
 ## SiteSettings Property
 Provides methods to store information in the website settings  
 **Type**: SiteSettings class
+
+
+
+## UILanguage Property
+The PageFabric application UI language code. The UI language is set from the Windows user language setting. If Windows is set to French, PageFabric will be in French, otherwise, PageFabric will be displayed in English. This property is read only.    
+**Type**: string (2 characters)
+* "en" for English version
+* "fr" for French version  
+
+**Example**
+```js
+let lang = PageFabric.Client.UILanguage;
+if (lang == "en") {
+    document.write("Hello");
+}
+if (lang == "fr") {
+    document.write("Bonjour");
+}
+```
+
+
 
 ## UserSettings Property
 Provides methods to store information in the user profile  
