@@ -11,5 +11,6 @@
 * [Overview](Javascript-API-Reference-Overview) 
 * [Client Class](Client-class)
 * [Document Class](Document-class)
+* [DocumentProperties Struct](DocumentProperties-Struct)
 * [PageFabric Class](PageFabric-Class)
 * [WebSite Class](WebSite-Class)
