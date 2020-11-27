@@ -30,7 +30,7 @@ The Keywords META provided for the current document. This property is read only.
 let docProperties = await PageFabric.Document.GetPropertiesAsync();
 if (docProperties != null)
 {
-    let pageDescription = docProperties.Keywords;
+    let pageKeywords = docProperties.Keywords;
 }
 ```
 
@@ -43,7 +43,7 @@ The Language of the current document. This property is read only.
 let docProperties = await PageFabric.Document.GetPropertiesAsync();
 if (docProperties != null)
 {
-    let pageDescription = docProperties.Language;
+    let pageLanguage = docProperties.Language;
 }
 ```
 
@@ -56,6 +56,6 @@ The Title META provided for the current document. This property is read only.
 let docProperties = await PageFabric.Document.GetPropertiesAsync();
 if (docProperties != null)
 {
-    let pageDescription = docProperties.Title;
+    let pageTitle = docProperties.Title;
 }
 ```
