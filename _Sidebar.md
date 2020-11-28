@@ -14,3 +14,4 @@
 * [DocumentProperties Struct](DocumentProperties-Struct)
 * [PageFabric Class](PageFabric-Class)
 * [WebSite Class](WebSite-Class)
+* [WebSiteProperties Struct](WebSiteProperties-Struct)
