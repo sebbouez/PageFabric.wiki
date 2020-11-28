@@ -15,7 +15,7 @@ Name | Description
 Will occur when the user loads a Website in PageFabric (File > Open).
 
 **Arguments**  
-* `WebSiteProperties` The WebSite properties. It cannot be null.
+* [`WebSiteProperties`](WebSiteProperties-Struct) The WebSite properties. It cannot be null.
 
 **Example**  
 
@@ -42,7 +42,7 @@ Returns the WebSite properties.
 * None
 
 **Returns**
-* `WebSiteProperties` The WebSite properties. It can be null it there is no WebSite currently loaded.
+* [`WebSiteProperties`](WebSiteProperties-Struct) The WebSite properties. It can be null it there is no WebSite currently loaded.
 
 **Example**
 ``` js
