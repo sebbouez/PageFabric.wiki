@@ -40,6 +40,7 @@ Name | Description
 [GetPropertiesAsync()](#getpropertiesasync-method) | Returns the current page Properties
 [GetSelectedTextAsync()](#getselectedtextasync-method) | Returns the selected text from the current page
 [GetSelectionAsync()](#getselectionasync-method) | Returns the selected Part from the current page
+[RemovePartAsync(string)](#removepartasyncstring-method) | Removes a specified Part (using its InternalID) from the current page
 [ReplaceSelectedTextAsync(string)](#replaceselectedtextasyncstring-method) | Replaces the current selected text on the page
 
 ## AppendPartAsync(string) Method
@@ -125,10 +126,37 @@ else {
 
 
 
+## RemovePartAsync(string) Method
+Removes a Part from the current page, using its InternalID.    
+If there is no Part with this InternalID, nothing will happen.
+
+**Arguments**
+* `string` The InternalID of the Part you want to remove.
+
+**Returns**
+* None
+
+**Exceptions**
+* `NoPageOpenedError` Will occur when no page is currently opened.
+* `EmptyValueError` Will occur when no argument is provided.
+
+**Example** 
+``` js
+let partId = "6fcec89f-be8a-4c7d-8115-fd1ff98a8e95";
+PageFabric.Document.RemovePartAsync(partId).then(function () {
+    // This method returns nothing when it works
+}, function (e) {
+    // treat the error if there is one
+});
+```
+
+
+
+
 
 ## ReplaceSelectedTextAsync(string) Method
 Replaces the selected text on the current page with the specified value. The value must be pure text. No HTML will be interpreted.  
-If there is no selection at that time, nothing will happen. .
+If there is no selection at that time, nothing will happen.
 
 **Arguments**
 * `string` The text to set in place of the current selection.
