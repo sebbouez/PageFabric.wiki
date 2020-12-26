@@ -87,11 +87,12 @@ Returns a Part with a provided InternalID. If no Part was found with the provide
 
 **Example** 
 ``` js
-let part = await PageFabric.Document.GetPartByIdAsync("54e76807-546a-4c67-905e-8ae271e99697");
-if (part != null)
-{
-    // found
-}
+let partId = "6fcec89f-be8a-4c7d-8115-fd1ff98a8e95";
+PageFabric.Document.GetPartByIdAsync(partId).then(function (part) {
+    // Do something with the "part" argument
+}, function (e) {
+    // treat the error if there is one
+});
 ```
 
 
