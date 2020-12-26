@@ -4,14 +4,14 @@ Represents the properties of a WebSite in PageFabric.
 
 Name | Type | Description
 ------------ | ------------- | -------------
-[Palette](#palette-property) | SitePalette struct | The current WebSite color palette
+[Palette](#palette-property) | [SitePalette struct](SitePalette-Struct) | The current WebSite color palette
 [Theme](#theme-property) | string | The base theme that the WebSite is using
 
 
 
 ## Palette Property
 The color palette used by the current WebSite. This property is read only.    
-**Type**: SitePalette  
+**Type**: [SitePalette](SitePalette-Struct)  
 **Example**
 ```js
 let siteProperties = await PageFabric.WebSite.GetPropertiesAsync();
