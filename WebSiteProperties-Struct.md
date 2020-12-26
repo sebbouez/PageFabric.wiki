@@ -4,7 +4,25 @@ Represents the properties of a WebSite in PageFabric.
 
 Name | Type | Description
 ------------ | ------------- | -------------
+[Palette](#palette-property) | SitePalette struct | The current WebSite color palette
 [Theme](#theme-property) | string | The base theme that the WebSite is using
+
+
+
+## Palette Property
+The color palette used by the current WebSite. This property is read only.    
+**Type**: SitePalette 
+**Example**
+```js
+let siteProperties = await PageFabric.WebSite.GetPropertiesAsync();
+if (siteProperties != null)
+{
+    let primaryColor = siteProperties.Palette.themePrimary;
+    // will return an hexa color such as #0078d4
+}
+```
+
+
 
 ## Theme Property
 The base theme that the WebSite is using. This property is read only.    
