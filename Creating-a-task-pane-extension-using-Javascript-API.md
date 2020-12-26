@@ -67,5 +67,6 @@ You can download the sample file here: [https://github.com/sebbouez/PageFabric/b
 
 ## What's next?
 * [Debug your task pane extension](Use-Dev-Mode-to-debug-your-extensions)
+* [Learn how to use WebSite theme CSS rules](Using-WebSite-CSS-rules)
 * Deploy your extension on your Web Host (soon!)
 * Register your extension in PageFabric Marketplace (soon!)
