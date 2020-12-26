@@ -37,6 +37,7 @@ PageFabric.Document.SelectionChanged(function(data) {
 Name | Description
 ------------ | -------------
 [AppendPartAsync(string)](#appendpartasyncstring-method) | Adds an element to the current page
+[GetPartByIdAsync(string)](#getpartbyidasyncstring-method) | Returns a Part with the provided ID
 [GetPropertiesAsync()](#getpropertiesasync-method) | Returns the current page Properties
 [GetSelectedTextAsync()](#getselectedtextasync-method) | Returns the selected text from the current page
 [GetSelectionAsync()](#getselectionasync-method) | Returns the selected Part from the current page
@@ -65,6 +66,34 @@ PageFabric.Document.AppendPartAsync("<h1>Lorem ipsum</h1>").then(function (r) {
     // display a message
 });
 ```
+
+
+
+## GetPartByIdAsync(string) Method
+Returns a Part with a provided InternalID. If no Part was found with the provided ID, it will return null.
+
+**Availability**  
+`2021.1` and above.  
+
+**Arguments**
+* `string` The InternalID of a Part.
+
+**Returns**
+* [`PartElement`](PartElement-Struct) The found Part. If the is no Part with the provided InternalId, the result is null.
+
+**Exceptions**
+* `NoPageOpenedError` Will occur when no page is currently opened.
+* `EmptyValueError` Will occur when no argument is provided.
+
+**Example** 
+``` js
+let part = await PageFabric.Document.GetPartByIdAsync("54e76807-546a-4c67-905e-8ae271e99697");
+if (part != null)
+{
+    // found
+}
+```
+
 
 
 
@@ -113,7 +142,7 @@ Returns the selected HTML Part from the current page.
 * None
 
 **Returns**
-* `PartElement` The selected Part from the current page. If the user did not select anything, the result is null.
+* [`PartElement`](PartElement-Struct) The selected Part from the current page. If the user did not select anything, the result is null.
 
 **Example** 
 ``` js
