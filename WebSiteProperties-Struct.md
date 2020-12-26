@@ -11,8 +11,14 @@ Name | Type | Description
 
 ## Palette Property
 The color palette used by the current WebSite. This property is read only.    
-**Type**: [SitePalette](SitePalette-Struct)  
-**Example**
+
+**Availability**  
+`2021.1` and above.  
+
+**Type**  
+* [SitePalette](SitePalette-Struct)  
+
+**Example**  
 ```js
 let siteProperties = await PageFabric.WebSite.GetPropertiesAsync();
 if (siteProperties != null)
@@ -26,8 +32,11 @@ if (siteProperties != null)
 
 ## Theme Property
 The base theme that the WebSite is using. This property is read only.    
-**Type**: string (Possible values `fabric`, `fluent`, `material`)  
-**Example**
+
+**Type**
+* string (Values `fabric`, `fluent`, `material`)  
+
+**Example**  
 ```js
 let siteProperties = await PageFabric.WebSite.GetPropertiesAsync();
 if (siteProperties != null)
