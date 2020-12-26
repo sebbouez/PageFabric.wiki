@@ -17,7 +17,7 @@ Name | Description
 Will occur when the user selects or deselects an element on the current document.
 
 **Arguments**  
-* `PartElement` The selected element on the document. If the user deselects all elements, the data is null.
+* [`PartElement`](PartElement-Struct) The selected element on the document. If the user deselects all elements, the data is null.
 
 **Example**  
 
