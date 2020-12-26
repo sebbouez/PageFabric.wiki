@@ -42,6 +42,8 @@ Name | Description
 [GetSelectionAsync()](#getselectionasync-method) | Returns the selected Part from the current page
 [RemovePartAsync(string)](#removepartasyncstring-method) | Removes a specified Part (using its InternalID) from the current page
 [ReplaceSelectedTextAsync(string)](#replaceselectedtextasyncstring-method) | Replaces the current selected text on the page
+[SelectPartAsync(string)](#selectpartasyncstring-method) | Visually select a part on the page using its InternalID
+
 
 ## AppendPartAsync(string) Method
 Appends an element on the page, just under the current selected element. If no element is selected, it will be added at the bottom of the page content area.
@@ -177,4 +179,29 @@ PageFabric.Document.ReplaceSelectedTextAsync("hello world").then(function (r) {
         // no page is opened
     }
 });
+```
+
+
+
+
+## SelectPartAsync(string) Method
+Visally selects a part on the page (adds the selection adorner around the element) using its InternalID. If there is no element with this ID, nothing happens.
+
+**Availability**  
+`2021.1` and above.
+
+**Arguments**
+* `string` The InternalID of the element you want to visually select.
+
+**Returns**
+* None
+
+**Exceptions**  
+* `NoPageOpenedError` Will occur when no page is currently opened.
+* `EmptyValueError` Will occur if you don't pass any argument to the method.
+
+**Example** 
+``` js
+// select a part on the page using an InternalID
+await PageFabric.Document.SelectPartAsync("0af0beb3-cda1-4af3-a552-c74aa2e2e0f3");
 ```
