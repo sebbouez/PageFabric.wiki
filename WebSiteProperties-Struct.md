@@ -11,7 +11,7 @@ Name | Type | Description
 
 ## Palette Property
 The color palette used by the current WebSite. This property is read only.    
-**Type**: SitePalette 
+**Type**: SitePalette  
 **Example**
 ```js
 let siteProperties = await PageFabric.WebSite.GetPropertiesAsync();
