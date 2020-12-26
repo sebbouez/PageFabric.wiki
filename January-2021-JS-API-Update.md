@@ -9,5 +9,5 @@
 ## Changes in WebSiteProperties Struct
 * Added the [Palette Property](WebSiteProperties-Struct#palette-property)
 
-#Fixed bugs
+# Fixed bugs
 None.
