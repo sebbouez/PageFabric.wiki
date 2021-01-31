@@ -61,6 +61,9 @@ All the given urls must start with "https://". If any of them doesn't start with
 **Availability**  
 `2021.2` and above.
 
+**Arguments**
+* `array` The list of image Urls you want to import in the current website assets collection
+
 **Returns**
 * `bool` The result of the import operation. `true` if the user accepts and downloads all the given urls, `false` if the user refuses to download the given urls.
 
