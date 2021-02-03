@@ -11,4 +11,5 @@ Task pane extensions are webpages included in PageFabric on the right side which
 
 
 ## Change log
+* [February 2021](February-2021-JS-API-Update)
 * [January 2021](January-2021-JS-API-Update)
