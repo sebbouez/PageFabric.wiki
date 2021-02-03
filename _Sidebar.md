@@ -6,6 +6,7 @@
 **Getting started**  
 * [Create your first task pane extension](Creating-a-task-pane-extension-using-Javascript-API)
 * [Debug your task pane extension](Use-Dev-Mode-to-debug-your-extensions)
+* [Send your extension to PageFabric Store](How-to-send-your-extensions%3F)
 
 **CSS Rules**
 * [WebSite theme rules](Using-WebSite-CSS-rules)
