@@ -61,6 +61,9 @@ if (docProperties != null)
 ## PublishedUrl Property
 The URL of the current page once it is published online. It may be empty if the user did not provide the [BaseUrl](WebSiteProperties-Struct#baseurl-property) when he created the Website. The page does not necessarily exist online, the address is calculated according to the parameters of the website, the user may not have published the website yet. This property is read only.    
 
+**Availability**  
+`2021.2` and above.
+
 **Type**: string  
 
 **Example**
