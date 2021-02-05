@@ -12,6 +12,36 @@ This class provides methods to read/edit the current document.
 Name | Description
 ------------ | -------------
 [SelectionChanged](#selectionchanged-event) | Will occur when the user selects or deselects a Part on the current active document
+[TextSelectionChanged](#textselectionchanged-event) | Will occur when the user selects or deselects text on the current active document
+
+
+
+
+
+## TextSelectionChanged Event
+Will occur when the user selects or deselects text on the current document.
+
+**Availability**  
+`2021.2` and above.
+
+**Arguments**  
+* `string` The selected text on the document. If the user deselects text, the data is empty.
+
+**Example**  
+
+``` js
+PageFabric.Document.TextSelectionChanged(function(text) {
+    document.getElementById("myDiv").innerHTML = "You selected: '" + text + "'";
+});
+```
+
+
+
+
+
+
+
+
 
 ## SelectionChanged Event
 Will occur when the user selects or deselects an element on the current document.
