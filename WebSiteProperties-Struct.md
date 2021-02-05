@@ -37,7 +37,7 @@ The unique identifier of the current Website. You can use it to store data in yo
 **Availability**  
 `2021.2` and above.  
 
-**Type**: string
+**Type**: string (length: 74 char, looks like "db3412db-fff1-491d-bee3-a26f69658056-5b5d6fc6-8d73-435c-8df0-66f7c4a76e78")
 
 **Example**  
 ```js
