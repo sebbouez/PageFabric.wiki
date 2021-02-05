@@ -1,5 +1,8 @@
 # New Features
 
+## Changes in Document class
+* Added the [TextSelectionChanged Event](DebSite-Class#textselectionchanged-event)
+
 ## Changes in WebSite class
 * Added the [TryImportAssetsAsync(array) Method](WebSite-Class#tryimportassetsasyncarray-method)
 
