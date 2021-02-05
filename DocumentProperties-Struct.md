@@ -5,6 +5,7 @@ Represents the properties of a document in PageFabric (a page in a Website).
 Name | Type | Description
 ------------ | ------------- | -------------
 [Description](#description-property) | string | The Description META provided for the current document
+[FileName](#filename-property) | string | The physical name of the current document
 [Keywords](#keywords-property) | string | The Keywords META provided for the current document
 [Language](#language-property) | string | The language of the current document
 [PublishedUrl](#publishedurl-property) | string | The URL of the page once it is published
@@ -23,6 +24,28 @@ if (docProperties != null)
     let pageDescription = docProperties.Description;
 }
 ```
+
+
+
+## FileName Property
+The physical name for the file on the disc (without the path). This property is read only.    
+
+**Availability**  
+`2021.2` and above.
+
+**Type**: string  
+
+**Example**
+```js
+let docProperties = await PageFabric.Document.GetPropertiesAsync();
+if (docProperties != null)
+{
+    let fileName = docProperties.FileName;
+    // returns something like "mypage.page"
+}
+```
+
+
 
 
 ## Keywords Property
