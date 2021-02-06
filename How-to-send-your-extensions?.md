@@ -3,7 +3,8 @@ Once you have created and tested your extensions, send an email to support@getpa
 Please describe:
 * Extension Name
 * Extension brief description
-* An image, png 64*64px
+* An image, png 128*128px
+* An icon, png 32*32px
 * The URL of your extension main page
 * The URL of your website
 * The author name
