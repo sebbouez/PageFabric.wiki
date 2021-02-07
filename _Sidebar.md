@@ -8,8 +8,9 @@
 * [Debug your task pane extension](Use-Dev-Mode-to-debug-your-extensions)
 * [Send your extension to PageFabric Store](How-to-send-your-extensions%3F)
 
-**CSS Rules**
+**Designing tips**
 * [WebSite theme rules](Using-WebSite-CSS-rules)
+* [Using assets protocol](Using-assets-protocol)
 
 **Javascript API Reference** 
 * [Overview](Javascript-API-Reference-Overview) 
