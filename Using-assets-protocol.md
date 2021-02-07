@@ -27,7 +27,7 @@ PageFabric.Document.AppendPartAsync(myDiv).then(function (r) {
 ```
 
 ### Import an image and use it
-This example will download an image from your extension website to the user's website assets collection and use it as a background after the operation is successful. 
+This example will download an image from your extension website (using [TryImportAssetsAsync Method](WebSite-Class#tryimportassetsasyncarray-method)) to the user's website assets collection and use it as a background after the operation is successful. 
 
 ```js
 
