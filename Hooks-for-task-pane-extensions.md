@@ -17,8 +17,12 @@ tables | Allows your extension to be visible in the context menu when a table is
 videos | Allows your extension to be visible in the context menu when a local video is selected (html `video` tag)
 
 ## Example
+This example adds your extension icon in the context menu for images and videos.
+
+![](https://github.com/sebbouez/PageFabric/blob/master/WikiAssets/jshooks.png)
+
 ``` html
 <head>
-    <meta name="pf:ActivableHooks" value="images;mosaics">
+    <meta name="pf:ActivableHooks" value="images;videos">
 </head>
 ```
