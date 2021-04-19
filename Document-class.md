@@ -11,8 +11,52 @@ This class provides methods to read/edit the current document.
 
 Name | Description
 ------------ | -------------
+[HookActivated](#hookactivated-event) | Will occur when the user activates your extension via a hook
 [SelectionChanged](#selectionchanged-event) | Will occur when the user selects or deselects a Part on the current active document
 [TextSelectionChanged](#textselectionchanged-event) | Will occur when the user selects or deselects text on the current active document
+
+
+
+
+## HookActivated Event
+Will occur when the user activates your extension via a hook.
+
+**Availability**  
+`2021.5` and above.
+
+**Arguments**  
+* `string` The hook code that raised the event.
+
+**Example**  
+
+``` js
+PageFabric.Document.HookActivated(function(code) {
+    // make a switch on the "code" argument
+});
+```
+
+
+
+
+
+## SelectionChanged Event
+Will occur when the user selects or deselects an element on the current document.
+
+**Arguments**  
+* [`PartElement`](PartElement-Struct) The selected element on the document. If the user deselects all elements, the data is null.
+
+**Example**  
+
+``` js
+PageFabric.Document.SelectionChanged(function(data) {
+    if (data == null) { 
+        // nothing is selected on the document
+    }
+    else {
+        // check details from the "data" object
+    }
+});
+```
 
 
 
@@ -42,25 +86,6 @@ PageFabric.Document.TextSelectionChanged(function(text) {
 
 
 
-
-## SelectionChanged Event
-Will occur when the user selects or deselects an element on the current document.
-
-**Arguments**  
-* [`PartElement`](PartElement-Struct) The selected element on the document. If the user deselects all elements, the data is null.
-
-**Example**  
-
-``` js
-PageFabric.Document.SelectionChanged(function(data) {
-    if (data == null) { 
-        // nothing is selected on the document
-    }
-    else {
-        // check details from the "data" object
-    }
-});
-```
 
 # Methods
 
