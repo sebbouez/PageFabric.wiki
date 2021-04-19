@@ -1,0 +1,19 @@
+Hooks are new ways to integrate your task pane extensions in PageFabric.
+
+## Supported hook codes
+This table shows the supported codes and where they apply:
+
+Name | Description
+------------ | -------------
+charts | Allows your extension to be visible in the context menu when a chart is selected
+images | Allows your extension to be visible in the context menu when an image is selected
+mosaics | Allows your extension to be visible in the context menu when a mosaic container is selected
+tables |  Allows your extension to be visible in the context menu when a table is selected
+videos | Allows your extension to be visible in the context menu when a local video is selected (html `video` tag)
+
+## Example
+``` html
+<head>
+    <meta name="pf:ActivableHooks" value="images;mosaics">
+</head>
+```
