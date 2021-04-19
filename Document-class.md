@@ -11,7 +11,7 @@ This class provides methods to read/edit the current document.
 
 Name | Description
 ------------ | -------------
-[HookActivated](#hookactivated-event) | Will occur when the user activates your extension via a hook
+[HookActivated](#hookactivated-event) | Will occur when the user activates your extension via a hook (see [Hooks](Hooks-for-task-pane-extensions))
 [SelectionChanged](#selectionchanged-event) | Will occur when the user selects or deselects a Part on the current active document
 [TextSelectionChanged](#textselectionchanged-event) | Will occur when the user selects or deselects text on the current active document
 
