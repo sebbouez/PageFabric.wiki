@@ -104,7 +104,7 @@ Will occur when the user activates your extension via a hook.
 **Example**  
 
 ``` js
-PageFabric.Document.HookActivated(function(code) {
+PageFabric.Client.HookActivated(function(code) {
     // make a switch on the "code" argument
 });
 ```
