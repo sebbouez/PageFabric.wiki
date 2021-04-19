@@ -60,6 +60,7 @@ Name | Description
 ------------ | -------------
 [Activated](#activated-event) | Will occur when the user activates your extension in the UI (your extension becomes active/visible)
 [ContextChanged](#contextchanged-event) | Will occur when the user opens or switches to another document
+[HookActivated](#hookactivated-event) | Will occur when the user activates your extension via a hook (see [Hooks](Hooks-for-task-pane-extensions))
 
 ## Activated Event
 Will occur when the user activates your extension in the UI (your extension becomes active/visible).  
@@ -87,6 +88,24 @@ Occurs when the user opens or switches to another document. Use it if you must r
 ``` js
 PageFabric.Client.ContextChanged(function(data) {
     // what to do when the user has loaded another page in its workspace
+});
+```
+
+
+## HookActivated Event
+Will occur when the user activates your extension via a hook.
+
+**Availability**  
+`2021.5` and above.
+
+**Arguments**  
+* `string` The hook code that raised the event.
+
+**Example**  
+
+``` js
+PageFabric.Document.HookActivated(function(code) {
+    // make a switch on the "code" argument
 });
 ```
 
