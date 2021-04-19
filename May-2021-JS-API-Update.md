@@ -1,5 +1,7 @@
 # New features
 
+* Added [Hooks for task pane extensions](Hooks-for-task-pane-extensions)
+
 ## New Structs and Classes
 
 ## Changes in Document class
