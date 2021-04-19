@@ -17,6 +17,7 @@
 * [Client Class](Client-class)
 * [Document Class](Document-class)
 * [DocumentProperties Struct](DocumentProperties-Struct)
+* [Hooks for task pane extensions](Hooks-for-task-pane-extensions)
 * [PartElement Struct](PartElement-Struct)
 * [PageFabric Class](PageFabric-Class)
 * [SitePalette Struct](SitePalette-Struct)
